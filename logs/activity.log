@@ -1,0 +1,269 @@
+[2025-12-03 05:09:17] LOGIN | USER: admin
+[2025-12-03 05:09:17] USER:admin | ROLE:admin | AKSI:HALAMAN DIAKSES | HALAMAN:/dashboard.php | IP:::1
+[2025-12-03 05:09:32] LOGOUT | USER: admin
+[2025-12-03 07:17:01] USER:admin | ROLE:admin | AKSI:HALAMAN DIAKSES | HALAMAN:/dashboard.php | IP:::1
+[2025-12-03 07:17:04] USER:admin | ROLE:admin | AKSI:HALAMAN DIAKSES | HALAMAN:/pegawai/list.php | IP:::1
+[2025-12-03 07:17:22] USER:admin | ROLE:admin | AKSI:HALAMAN DIAKSES | HALAMAN:/pegawai/delete.php?id=1 | IP:::1
+[2025-12-03 07:17:22] USER:admin | ROLE:admin | AKSI:DELETE PEGAWAI ID 1 | HALAMAN:/pegawai/delete.php?id=1 | IP:::1
+[2025-12-03 07:17:22] USER:admin | ROLE:admin | AKSI:HALAMAN DIAKSES | HALAMAN:/pegawai/list.php | IP:::1
+[2025-12-03 07:17:23] USER:admin | ROLE:admin | AKSI:HALAMAN DIAKSES | HALAMAN:/pegawai/add.php | IP:::1
+[2025-12-03 07:17:35] USER:admin | ROLE:admin | AKSI:HALAMAN DIAKSES | HALAMAN:/pegawai/add.php | IP:::1
+[2025-12-03 07:17:35] USER:admin | ROLE:admin | AKSI:TAMBAH PEGAWAI | HALAMAN:/pegawai/add.php | IP:::1
+[2025-12-03 07:17:35] USER:admin | ROLE:admin | AKSI:HALAMAN DIAKSES | HALAMAN:/pegawai/list.php | IP:::1
+[2025-12-03 07:20:11] USER:admin | ROLE:admin | AKSI:HALAMAN DIAKSES | HALAMAN:/pegawai/list.php | IP:::1
+[2025-12-03 07:20:12] USER:admin | ROLE:admin | AKSI:HALAMAN DIAKSES | HALAMAN:/dashboard.php | IP:::1
+[2025-12-03 07:20:13] LOGOUT | USER: admin
+[2025-12-03 07:23:04] USER:user | ROLE:user | AKSI:HALAMAN DIAKSES | HALAMAN:/dashboard.php | IP:::1
+[2025-12-03 07:24:59] USER:admin | ROLE:admin | AKSI:HALAMAN DIAKSES | HALAMAN:/dashboard.php | IP:::1
+[2025-12-03 07:25:05] LOGOUT | USER: admin
+[2025-12-03 07:26:25] USER:user | ROLE:user | AKSI:HALAMAN DIAKSES | HALAMAN:/dashboard.php | IP:::1
+[2025-12-03 07:26:26] USER:user | ROLE:user | AKSI:HALAMAN DIAKSES | HALAMAN:/pegawai/list.php | IP:::1
+[2025-12-03 07:26:26] USER:user | ROLE:user | AKSI:AKSES DITOLAK (BUKAN ADMIN) | HALAMAN:/pegawai/list.php | IP:::1
+[2025-12-03 07:26:36] USER:user | ROLE:user | AKSI:HALAMAN DIAKSES | HALAMAN:/pegawai/list.php | IP:::1
+[2025-12-03 07:26:36] USER:user | ROLE:user | AKSI:AKSES DITOLAK (BUKAN ADMIN) | HALAMAN:/pegawai/list.php | IP:::1
+[2025-12-03 07:26:58] USER:user | ROLE:user | AKSI:HALAMAN DIAKSES | HALAMAN:/pegawai/list.php | IP:::1
+[2025-12-03 07:26:58] USER:user | ROLE:user | AKSI:AKSES DITOLAK (BUKAN ADMIN) | HALAMAN:/pegawai/list.php | IP:::1
+[2025-12-03 07:29:24] USER:user | ROLE:user | AKSI:HALAMAN DIAKSES | HALAMAN:/pegawai/list.php | IP:::1
+[2025-12-03 07:29:24] USER:user | ROLE:user | AKSI:AKSES DITOLAK (BUKAN ADMIN) | HALAMAN:/pegawai/list.php | IP:::1
+[2025-12-03 07:30:14] USER:user | ROLE:user | AKSI:HALAMAN DIAKSES | HALAMAN:/dashboard.php | IP:::1
+[2025-12-03 07:30:15] USER:user | ROLE:user | AKSI:HALAMAN DIAKSES | HALAMAN:/pegawai/list.php | IP:::1
+[2025-12-03 07:30:15] USER:user | ROLE:user | AKSI:AKSES DITOLAK (BUKAN ADMIN) | HALAMAN:/pegawai/list.php | IP:::1
+[2025-12-03 07:31:28] USER:user | ROLE:user | AKSI:HALAMAN DIAKSES | HALAMAN:/dashboard.php | IP:::1
+[2025-12-03 07:31:29] USER:user | ROLE:user | AKSI:HALAMAN DIAKSES | HALAMAN:/pegawai/list.php | IP:::1
+[2025-12-03 07:31:29] USER:user | ROLE:user | AKSI:AKSES DITOLAK (BUKAN ADMIN) | HALAMAN:/pegawai/list.php | IP:::1
+[2025-12-03 07:34:09] USER:user | ROLE:user | AKSI:HALAMAN DIAKSES | HALAMAN:/dashboard.php | IP:::1
+[2025-12-03 07:34:11] USER:user | ROLE:user | AKSI:HALAMAN DIAKSES | HALAMAN:/pegawai/list.php | IP:::1
+[2025-12-03 07:34:11] USER:user | ROLE:user | AKSI:AKSES DITOLAK (BUKAN ADMIN) | HALAMAN:/pegawai/list.php | IP:::1
+[2025-12-03 07:37:27] USER:user | ROLE:user | AKSI:HALAMAN DIAKSES | HALAMAN:/dashboard.php | IP:::1
+[2025-12-03 07:37:28] USER:user | ROLE:user | AKSI:HALAMAN DIAKSES | HALAMAN:/pegawai/list.php | IP:::1
+[2025-12-03 07:37:28] USER:user | ROLE:user | AKSI:AKSES DITOLAK (BUKAN ADMIN) | HALAMAN:/pegawai/list.php | IP:::1
+[2025-12-03 07:42:24] USER:GUEST | ROLE:- | AKSI:HALAMAN DIAKSES | HALAMAN:/pegawai/list.php | IP:::1
+[2025-12-03 07:42:24] USER:GUEST | ROLE:- | AKSI:AKSES DITOLAK (BELUM LOGIN) | HALAMAN:/pegawai/list.php | IP:::1
+[2025-12-03 07:42:48] USER:user | ROLE:user | AKSI:HALAMAN DIAKSES | HALAMAN:/dashboard.php | IP:::1
+[2025-12-03 07:42:52] USER:user | ROLE:user | AKSI:HALAMAN DIAKSES | HALAMAN:/pegawai/list.php | IP:::1
+[2025-12-03 07:42:52] USER:user | ROLE:user | AKSI:AKSES DITOLAK (BUKAN ADMIN) | HALAMAN:/pegawai/list.php | IP:::1
+[2025-12-03 07:45:05] USER:GUEST | ROLE:- | AKSI:HALAMAN DIAKSES | HALAMAN:/dashboard.php | IP:::1
+[2025-12-03 07:45:05] USER:GUEST | ROLE:- | AKSI:AKSES DITOLAK (BELUM LOGIN) | HALAMAN:/dashboard.php | IP:::1
+[2025-12-03 07:45:14] USER:user | ROLE:user | AKSI:HALAMAN DIAKSES | HALAMAN:/dashboard.php | IP:::1
+[2025-12-03 07:45:17] USER:user | ROLE:user | AKSI:HALAMAN DIAKSES | HALAMAN:/pegawai/list.php | IP:::1
+[2025-12-03 07:45:17] USER:user | ROLE:user | AKSI:AKSES DITOLAK (BUKAN ADMIN) | HALAMAN:/pegawai/list.php | IP:::1
+[2025-12-03 07:45:52] USER:admin | ROLE:admin | AKSI:HALAMAN DIAKSES | HALAMAN:/dashboard.php | IP:::1
+[2025-12-03 07:45:53] USER:admin | ROLE:admin | AKSI:HALAMAN DIAKSES | HALAMAN:/pegawai/list.php | IP:::1
+[2025-12-03 07:46:00] LOGOUT | USER: admin
+[2025-12-03 07:46:12] USER:GUEST | ROLE:- | AKSI:HALAMAN DIAKSES | HALAMAN:/pegawai/list.php | IP:::1
+[2025-12-03 07:46:12] USER:GUEST | ROLE:- | AKSI:AKSES DITOLAK (BELUM LOGIN) | HALAMAN:/pegawai/list.php | IP:::1
+[2025-12-03 07:46:20] USER:GUEST | ROLE:- | AKSI:HALAMAN DIAKSES | HALAMAN:/pegawai/list.php | IP:::1
+[2025-12-03 07:46:20] USER:GUEST | ROLE:- | AKSI:AKSES DITOLAK (BELUM LOGIN) | HALAMAN:/pegawai/list.php | IP:::1
+[2025-12-03 07:47:25] USER:user | ROLE:user | AKSI:HALAMAN DIAKSES | HALAMAN:/dashboard.php | IP:::1
+[2025-12-03 07:48:17] USER:user | ROLE:user | AKSI:HALAMAN DIAKSES | HALAMAN:/dashboard.php | IP:::1
+[2025-12-03 07:48:18] USER:user | ROLE:user | AKSI:HALAMAN DIAKSES | HALAMAN:/pegawai/list.php | IP:::1
+[2025-12-03 07:48:18] USER:user | ROLE:user | AKSI:AKSES DITOLAK (BUKAN ADMIN) | HALAMAN:/pegawai/list.php | IP:::1
+[2025-12-03 07:50:20] USER:user | ROLE:user | AKSI:HALAMAN DIAKSES | HALAMAN:/dashboard.php | IP:::1
+[2025-12-03 07:50:22] USER:user | ROLE:user | AKSI:HALAMAN DIAKSES | HALAMAN:/logout.php | IP:::1
+[2025-12-03 07:50:22] USER:user | ROLE:user | AKSI:USER LOGOUT | HALAMAN:/logout.php | IP:::1
+[2025-12-03 07:50:36] USER:admin | ROLE:admin | AKSI:HALAMAN DIAKSES | HALAMAN:/dashboard.php | IP:::1
+[2025-12-03 07:50:43] USER:admin | ROLE:admin | AKSI:HALAMAN DIAKSES | HALAMAN:/pegawai/list.php | IP:::1
+[2025-12-03 07:50:51] USER:admin | ROLE:admin | AKSI:HALAMAN DIAKSES | HALAMAN:/pegawai/edit.php?id=2 | IP:::1
+[2025-12-03 07:50:57] USER:admin | ROLE:admin | AKSI:HALAMAN DIAKSES | HALAMAN:/pegawai/edit.php?id=2 | IP:::1
+[2025-12-03 07:50:57] USER:admin | ROLE:admin | AKSI:UPDATE PEGAWAI ID 2 | HALAMAN:/pegawai/edit.php?id=2 | IP:::1
+[2025-12-03 07:50:57] USER:admin | ROLE:admin | AKSI:HALAMAN DIAKSES | HALAMAN:/pegawai/list.php | IP:::1
+[2025-12-03 07:52:25] USER:admin | ROLE:admin | AKSI:HALAMAN DIAKSES | HALAMAN:/pegawai/list.php | IP:::1
+[2025-12-03 07:52:26] USER:admin | ROLE:admin | AKSI:HALAMAN DIAKSES | HALAMAN:/pegawai/list.php | IP:::1
+[2025-12-03 07:52:26] USER:admin | ROLE:admin | AKSI:HALAMAN DIAKSES | HALAMAN:/pegawai/list.php | IP:::1
+[2025-12-03 07:52:26] USER:admin | ROLE:admin | AKSI:HALAMAN DIAKSES | HALAMAN:/pegawai/list.php | IP:::1
+[2025-12-03 07:52:59] USER:admin | ROLE:admin | AKSI:HALAMAN DIAKSES | HALAMAN:/pegawai/list.php | IP:::1
+[2025-12-03 07:52:59] USER:admin | ROLE:admin | AKSI:HALAMAN DIAKSES | HALAMAN:/pegawai/list.php | IP:::1
+[2025-12-03 07:53:01] USER:admin | ROLE:admin | AKSI:HALAMAN DIAKSES | HALAMAN:/pegawai/edit.php?id=2 | IP:::1
+[2025-12-03 07:53:10] USER:admin | ROLE:admin | AKSI:HALAMAN DIAKSES | HALAMAN:/pegawai/edit.php?id=2 | IP:::1
+[2025-12-03 07:53:10] USER:admin | ROLE:admin | AKSI:UPDATE PEGAWAI ID 2 | HALAMAN:/pegawai/edit.php?id=2 | IP:::1
+[2025-12-03 07:53:10] USER:admin | ROLE:admin | AKSI:HALAMAN DIAKSES | HALAMAN:/pegawai/list.php | IP:::1
+[2025-12-03 07:55:09] USER:admin | ROLE:admin | AKSI:HALAMAN DIAKSES | HALAMAN:/pegawai/list.php | IP:::1
+[2025-12-03 07:55:11] USER:admin | ROLE:admin | AKSI:HALAMAN DIAKSES | HALAMAN:/pegawai/edit.php?id=2 | IP:::1
+[2025-12-03 07:55:23] USER:admin | ROLE:admin | AKSI:HALAMAN DIAKSES | HALAMAN:/pegawai/edit.php?id=2 | IP:::1
+[2025-12-03 07:55:23] USER:admin | ROLE:admin | AKSI:HALAMAN DIAKSES | HALAMAN:/pegawai/list.php | IP:::1
+[2025-12-03 07:55:36] USER:admin | ROLE:admin | AKSI:HALAMAN DIAKSES | HALAMAN:/pegawai/delete.php?id=2 | IP:::1
+[2025-12-03 07:55:36] USER:admin | ROLE:admin | AKSI:HALAMAN DIAKSES | HALAMAN:/pegawai/list.php | IP:::1
+[2025-12-03 07:55:38] USER:admin | ROLE:admin | AKSI:HALAMAN DIAKSES | HALAMAN:/pegawai/add.php | IP:::1
+[2025-12-03 07:55:49] USER:admin | ROLE:admin | AKSI:HALAMAN DIAKSES | HALAMAN:/pegawai/add.php | IP:::1
+[2025-12-03 07:55:49] USER:admin | ROLE:admin | AKSI:HALAMAN DIAKSES | HALAMAN:/pegawai/list.php | IP:::1
+[2025-12-03 07:57:03] USER:admin | ROLE:admin | AKSI:HALAMAN DIAKSES | HALAMAN:/pegawai/list.php | IP:::1
+[2025-12-03 07:57:03] USER:admin | ROLE:admin | AKSI:HALAMAN DIAKSES | HALAMAN:/pegawai/list.php | IP:::1
+[2025-12-03 07:57:04] USER:admin | ROLE:admin | AKSI:HALAMAN DIAKSES | HALAMAN:/pegawai/list.php | IP:::1
+[2025-12-03 07:57:04] USER:admin | ROLE:admin | AKSI:HALAMAN DIAKSES | HALAMAN:/pegawai/list.php | IP:::1
+[2025-12-03 07:57:05] USER:admin | ROLE:admin | AKSI:HALAMAN DIAKSES | HALAMAN:/pegawai/delete.php?id=3 | IP:::1
+[2025-12-03 07:57:05] USER:admin | ROLE:admin | AKSI:HALAMAN DIAKSES | HALAMAN:/pegawai/list.php | IP:::1
+[2025-12-03 07:57:07] USER:admin | ROLE:admin | AKSI:HALAMAN DIAKSES | HALAMAN:/pegawai/add.php | IP:::1
+[2025-12-03 07:57:13] USER:admin | ROLE:admin | AKSI:HALAMAN DIAKSES | HALAMAN:/pegawai/add.php | IP:::1
+[2025-12-03 07:57:13] USER:admin | ROLE:admin | AKSI:HALAMAN DIAKSES | HALAMAN:/pegawai/list.php | IP:::1
+[2025-12-03 07:57:32] USER:admin | ROLE:admin | AKSI:HALAMAN DIAKSES | HALAMAN:/dashboard.php | IP:::1
+[2025-12-03 07:57:33] USER:admin | ROLE:admin | AKSI:HALAMAN DIAKSES | HALAMAN:/logout.php | IP:::1
+[2025-12-03 07:57:33] USER:admin | ROLE:admin | AKSI:USER LOGOUT | HALAMAN:/logout.php | IP:::1
+[2025-12-03 07:57:43] USER:user | ROLE:user | AKSI:HALAMAN DIAKSES | HALAMAN:/dashboard.php | IP:::1
+[2025-12-03 07:57:48] USER:user | ROLE:user | AKSI:HALAMAN DIAKSES | HALAMAN:/logout.php | IP:::1
+[2025-12-03 07:57:48] USER:user | ROLE:user | AKSI:USER LOGOUT | HALAMAN:/logout.php | IP:::1
+[2025-12-03 07:57:54] USER:GUEST | ROLE:- | AKSI:HALAMAN DIAKSES | HALAMAN:/dashboard.php | IP:::1
+[2025-12-03 07:57:54] USER:GUEST | ROLE:- | AKSI:AKSES DITOLAK (BELUM LOGIN) | HALAMAN:/dashboard.php | IP:::1
+[2025-12-03 07:59:12] USER:admin | ROLE:admin | AKSI:HALAMAN DIAKSES | HALAMAN:/dashboard.php | IP:::1
+[2025-12-03 07:59:15] USER:admin | ROLE:admin | AKSI:HALAMAN DIAKSES | HALAMAN:/pegawai/list.php | IP:::1
+[2025-12-03 07:59:18] USER:admin | ROLE:admin | AKSI:HALAMAN DIAKSES | HALAMAN:/dashboard.php | IP:::1
+[2025-12-03 07:59:19] USER:admin | ROLE:admin | AKSI:HALAMAN DIAKSES | HALAMAN:/logout.php | IP:::1
+[2025-12-03 07:59:19] USER:admin | ROLE:admin | AKSI:USER LOGOUT | HALAMAN:/logout.php | IP:::1
+[2025-12-03 07:59:24] USER:GUEST | ROLE:- | AKSI:HALAMAN DIAKSES | HALAMAN:/pegawai/list.php | IP:::1
+[2025-12-03 07:59:24] USER:GUEST | ROLE:- | AKSI:AKSES DITOLAK (BELUM LOGIN) | HALAMAN:/pegawai/list.php | IP:::1
+[2025-12-03 08:02:50] USER:user | ROLE:user | AKSI:HALAMAN DIAKSES | HALAMAN:/dashboard.php | IP:::1
+[2025-12-03 08:05:23] USER:user | ROLE:user | AKSI:HALAMAN DIAKSES | HALAMAN:/dashboard.php | IP:::1
+[2025-12-03 08:05:23] USER:user | ROLE:user | AKSI:HALAMAN DIAKSES | HALAMAN:/dashboard.php | IP:::1
+[2025-12-03 08:05:24] USER:user | ROLE:user | AKSI:HALAMAN DIAKSES | HALAMAN:/logout.php | IP:::1
+[2025-12-03 08:05:24] USER:user | ROLE:user | AKSI:USER LOGOUT | HALAMAN:/logout.php | IP:::1
+[2025-12-03 08:09:24] USER:admin | ROLE:admin | AKSI:HALAMAN DIAKSES | HALAMAN:/dashboard.php | IP:::1
+[2025-12-03 08:09:26] USER:admin | ROLE:admin | AKSI:HALAMAN DIAKSES | HALAMAN:/logout.php | IP:::1
+[2025-12-03 08:09:26] USER:admin | ROLE:admin | AKSI:USER LOGOUT | HALAMAN:/logout.php | IP:::1
+[2025-12-03 08:15:35] USER:admin | ROLE:admin | AKSI:HALAMAN DIAKSES | HALAMAN:/dashboard.php | IP:::1
+[2025-12-03 08:15:41] USER:admin | ROLE:admin | AKSI:HALAMAN DIAKSES | HALAMAN:/logout.php | IP:::1
+[2025-12-03 08:15:41] USER:admin | ROLE:admin | AKSI:USER LOGOUT | HALAMAN:/logout.php | IP:::1
+[2025-12-03 08:18:50] USER:admin | ROLE:admin | AKSI:HALAMAN DIAKSES | HALAMAN:/dashboard.php | IP:::1
+[2025-12-03 08:18:51] USER:admin | ROLE:admin | AKSI:HALAMAN DIAKSES | HALAMAN:/logout.php | IP:::1
+[2025-12-03 08:18:51] USER:admin | ROLE:admin | AKSI:USER LOGOUT | HALAMAN:/logout.php | IP:::1
+[2025-12-03 08:20:16] USER:admin | ROLE:admin | AKSI:HALAMAN DIAKSES | HALAMAN:/dashboard.php | IP:::1
+[2025-12-03 08:20:20] USER:admin | ROLE:admin | AKSI:HALAMAN DIAKSES | HALAMAN:/logout.php | IP:::1
+[2025-12-03 08:20:20] USER:admin | ROLE:admin | AKSI:USER LOGOUT | HALAMAN:/logout.php | IP:::1
+[2025-12-03 08:21:44] USER:admin | ROLE:admin | AKSI:HALAMAN DIAKSES | HALAMAN:/dashboard.php | IP:::1
+[2025-12-03 08:22:05] USER:admin | ROLE:admin | AKSI:HALAMAN DIAKSES | HALAMAN:/dashboard.php | IP:::1
+[2025-12-03 08:22:15] USER:admin | ROLE:admin | AKSI:HALAMAN DIAKSES | HALAMAN:/logout.php | IP:::1
+[2025-12-03 08:22:15] USER:admin | ROLE:admin | AKSI:USER LOGOUT | HALAMAN:/logout.php | IP:::1
+[2025-12-03 08:52:40] USER:admin | ROLE:admin | AKSI:HALAMAN DIAKSES | HALAMAN:/dashboard.php | IP:::1
+[2025-12-03 08:52:44] USER:admin | ROLE:admin | AKSI:HALAMAN DIAKSES | HALAMAN:/logout.php | IP:::1
+[2025-12-03 08:52:44] USER:admin | ROLE:admin | AKSI:USER LOGOUT | HALAMAN:/logout.php | IP:::1
+[2025-12-03 08:55:05] USER:admin | ROLE:admin | AKSI:HALAMAN DIAKSES | HALAMAN:/dashboard.php | IP:::1
+[2025-12-03 08:55:11] USER:admin | ROLE:admin | AKSI:HALAMAN DIAKSES | HALAMAN:/pegawai/list.php | IP:::1
+[2025-12-03 08:55:16] USER:admin | ROLE:admin | AKSI:HALAMAN DIAKSES | HALAMAN:/dashboard.php | IP:::1
+[2025-12-03 09:00:00] USER:admin | ROLE:admin | AKSI:HALAMAN DIAKSES | HALAMAN:/dashboard.php | IP:::1
+[2025-12-03 09:00:03] USER:admin | ROLE:admin | AKSI:HALAMAN DIAKSES | HALAMAN:/pegawai/list.php | IP:::1
+[2025-12-03 09:00:13] USER:admin | ROLE:admin | AKSI:HALAMAN DIAKSES | HALAMAN:/dashboard.php | IP:::1
+[2025-12-03 09:02:31] USER:admin | ROLE:admin | AKSI:HALAMAN DIAKSES | HALAMAN:/dashboard.php | IP:::1
+[2025-12-03 09:03:05] USER:admin | ROLE:admin | AKSI:HALAMAN DIAKSES | HALAMAN:/logout.php | IP:::1
+[2025-12-03 09:03:05] USER:admin | ROLE:admin | AKSI:USER LOGOUT | HALAMAN:/logout.php | IP:::1
+[2025-12-03 09:03:12] USER:admin | ROLE:admin | AKSI:HALAMAN DIAKSES | HALAMAN:/dashboard.php | IP:::1
+[2025-12-03 09:03:29] USER:admin | ROLE:admin | AKSI:HALAMAN DIAKSES | HALAMAN:/dashboard.php | IP:::1
+[2025-12-03 09:03:46] USER:admin | ROLE:admin | AKSI:HALAMAN DIAKSES | HALAMAN:/pegawai/list.php | IP:::1
+[2025-12-03 09:04:25] USER:admin | ROLE:admin | AKSI:HALAMAN DIAKSES | HALAMAN:/pegawai/list.php | IP:::1
+[2025-12-03 09:05:00] USER:admin | ROLE:admin | AKSI:HALAMAN DIAKSES | HALAMAN:/dashboard.php | IP:::1
+[2025-12-03 09:05:01] USER:admin | ROLE:admin | AKSI:HALAMAN DIAKSES | HALAMAN:/pegawai/list.php | IP:::1
+[2025-12-03 09:05:19] USER:admin | ROLE:admin | AKSI:HALAMAN DIAKSES | HALAMAN:/pegawai/list.php | IP:::1
+[2025-12-03 09:05:59] USER:admin | ROLE:admin | AKSI:HALAMAN DIAKSES | HALAMAN:/pegawai/list.php | IP:::1
+[2025-12-03 09:06:20] USER:admin | ROLE:admin | AKSI:HALAMAN DIAKSES | HALAMAN:/pegawai/list.php | IP:::1
+[2025-12-03 09:16:57] USER:admin | ROLE:admin | AKSI:HALAMAN DIAKSES | HALAMAN:/pegawai/list.php | IP:::1
+[2025-12-03 09:19:28] USER:admin | ROLE:admin | AKSI:HALAMAN DIAKSES | HALAMAN:/pegawai/list.php | IP:::1
+[2025-12-03 09:19:29] USER:admin | ROLE:admin | AKSI:HALAMAN DIAKSES | HALAMAN:/pegawai/list.php | IP:::1
+[2025-12-03 09:20:35] USER:admin | ROLE:admin | AKSI:HALAMAN DIAKSES | HALAMAN:/pegawai/list.php | IP:::1
+[2025-12-03 09:20:35] USER:admin | ROLE:admin | AKSI:HALAMAN DIAKSES | HALAMAN:/pegawai/list.php | IP:::1
+[2025-12-03 09:20:35] USER:admin | ROLE:admin | AKSI:HALAMAN DIAKSES | HALAMAN:/pegawai/list.php | IP:::1
+[2025-12-03 09:20:35] USER:admin | ROLE:admin | AKSI:HALAMAN DIAKSES | HALAMAN:/pegawai/list.php | IP:::1
+[2025-12-03 09:20:36] USER:admin | ROLE:admin | AKSI:HALAMAN DIAKSES | HALAMAN:/pegawai/list.php | IP:::1
+[2025-12-03 09:20:36] USER:admin | ROLE:admin | AKSI:HALAMAN DIAKSES | HALAMAN:/pegawai/list.php | IP:::1
+[2025-12-03 09:26:34] USER:admin | ROLE:admin | AKSI:HALAMAN DIAKSES | HALAMAN:/pegawai/list.php | IP:::1
+[2025-12-03 09:26:34] USER:admin | ROLE:admin | AKSI:HALAMAN DIAKSES | HALAMAN:/pegawai/list.php | IP:::1
+[2025-12-03 09:26:34] USER:admin | ROLE:admin | AKSI:HALAMAN DIAKSES | HALAMAN:/pegawai/list.php | IP:::1
+[2025-12-03 09:26:34] USER:admin | ROLE:admin | AKSI:HALAMAN DIAKSES | HALAMAN:/pegawai/list.php | IP:::1
+[2025-12-03 09:26:34] USER:admin | ROLE:admin | AKSI:HALAMAN DIAKSES | HALAMAN:/pegawai/list.php | IP:::1
+[2025-12-03 09:26:35] USER:admin | ROLE:admin | AKSI:HALAMAN DIAKSES | HALAMAN:/pegawai/list.php | IP:::1
+[2025-12-03 09:26:58] USER:admin | ROLE:admin | AKSI:HALAMAN DIAKSES | HALAMAN:/pegawai/list.php | IP:::1
+[2025-12-03 09:27:07] USER:admin | ROLE:admin | AKSI:HALAMAN DIAKSES | HALAMAN:/dashboard.php | IP:::1
+[2025-12-03 09:27:08] USER:admin | ROLE:admin | AKSI:HALAMAN DIAKSES | HALAMAN:/pegawai/list.php | IP:::1
+[2025-12-03 09:27:10] USER:admin | ROLE:admin | AKSI:HALAMAN DIAKSES | HALAMAN:/pegawai/add.php | IP:::1
+[2025-12-03 09:27:58] USER:admin | ROLE:admin | AKSI:HALAMAN DIAKSES | HALAMAN:/pegawai/add.php | IP:::1
+[2025-12-03 09:27:58] USER:admin | ROLE:admin | AKSI:HALAMAN DIAKSES | HALAMAN:/pegawai/add.php | IP:::1
+[2025-12-03 09:27:59] USER:admin | ROLE:admin | AKSI:HALAMAN DIAKSES | HALAMAN:/pegawai/add.php | IP:::1
+[2025-12-03 09:28:02] USER:admin | ROLE:admin | AKSI:HALAMAN DIAKSES | HALAMAN:/pegawai/list.php | IP:::1
+[2025-12-03 09:28:03] USER:admin | ROLE:admin | AKSI:HALAMAN DIAKSES | HALAMAN:/dashboard.php | IP:::1
+[2025-12-03 09:28:04] USER:admin | ROLE:admin | AKSI:HALAMAN DIAKSES | HALAMAN:/pegawai/list.php | IP:::1
+[2025-12-03 09:28:06] USER:admin | ROLE:admin | AKSI:HALAMAN DIAKSES | HALAMAN:/pegawai/add.php | IP:::1
+[2025-12-03 09:29:20] USER:admin | ROLE:admin | AKSI:HALAMAN DIAKSES | HALAMAN:/pegawai/add.php | IP:::1
+[2025-12-03 09:29:30] USER:admin | ROLE:admin | AKSI:HALAMAN DIAKSES | HALAMAN:/pegawai/list.php | IP:::1
+[2025-12-03 09:29:34] USER:admin | ROLE:admin | AKSI:HALAMAN DIAKSES | HALAMAN:/pegawai/add.php | IP:::1
+[2025-12-03 09:29:37] USER:admin | ROLE:admin | AKSI:HALAMAN DIAKSES | HALAMAN:/pegawai/edit.php?id=1 | IP:::1
+[2025-12-03 09:30:26] USER:admin | ROLE:admin | AKSI:HALAMAN DIAKSES | HALAMAN:/pegawai/edit.php?id=1 | IP:::1
+[2025-12-03 09:30:30] USER:admin | ROLE:admin | AKSI:HALAMAN DIAKSES | HALAMAN:/pegawai/list.php | IP:::1
+[2025-12-03 09:30:32] USER:admin | ROLE:admin | AKSI:HALAMAN DIAKSES | HALAMAN:/pegawai/add.php | IP:::1
+[2025-12-03 09:30:35] USER:admin | ROLE:admin | AKSI:HALAMAN DIAKSES | HALAMAN:/pegawai/edit.php?id=1 | IP:::1
+[2025-12-03 09:39:40] USER:admin | ROLE:admin | AKSI:HALAMAN DIAKSES | HALAMAN:/pegawai/edit.php?id=1 | IP:::1
+[2025-12-03 09:40:56] USER:admin | ROLE:admin | AKSI:HALAMAN DIAKSES | HALAMAN:/pegawai/edit.php?id=1 | IP:::1
+[2025-12-03 09:41:38] USER:admin | ROLE:admin | AKSI:HALAMAN DIAKSES | HALAMAN:/pegawai/edit.php?id=1 | IP:::1
+[2025-12-03 09:41:39] USER:admin | ROLE:admin | AKSI:HALAMAN DIAKSES | HALAMAN:/pegawai/edit.php?id=1 | IP:::1
+[2025-12-03 09:42:39] USER:admin | ROLE:admin | AKSI:HALAMAN DIAKSES | HALAMAN:/pegawai/edit.php?id=1 | IP:::1
+[2025-12-03 09:42:43] USER:admin | ROLE:admin | AKSI:HALAMAN DIAKSES | HALAMAN:/pegawai/list.php | IP:::1
+[2025-12-03 09:42:44] USER:admin | ROLE:admin | AKSI:HALAMAN DIAKSES | HALAMAN:/pegawai/add.php | IP:::1
+[2025-12-03 09:42:46] USER:admin | ROLE:admin | AKSI:HALAMAN DIAKSES | HALAMAN:/pegawai/add.php | IP:::1
+[2025-12-03 09:42:49] USER:admin | ROLE:admin | AKSI:HALAMAN DIAKSES | HALAMAN:/pegawai/list.php | IP:::1
+[2025-12-03 09:42:51] USER:admin | ROLE:admin | AKSI:HALAMAN DIAKSES | HALAMAN:/pegawai/edit.php?id=1 | IP:::1
+[2025-12-04 03:24:03] USER:admin | ROLE:admin | AKSI:HALAMAN DIAKSES | HALAMAN:/dashboard.php | IP:::1
+[2025-12-04 03:24:07] USER:admin | ROLE:admin | AKSI:HALAMAN DIAKSES | HALAMAN:/pegawai/list.php | IP:::1
+[2025-12-04 03:24:12] USER:admin | ROLE:admin | AKSI:HALAMAN DIAKSES | HALAMAN:/pegawai/add.php | IP:::1
+[2025-12-04 03:24:16] USER:admin | ROLE:admin | AKSI:HALAMAN DIAKSES | HALAMAN:/pegawai/edit.php?id=1 | IP:::1
+[2025-12-04 03:24:45] USER:admin | ROLE:admin | AKSI:HALAMAN DIAKSES | HALAMAN:/pegawai/edit.php?id=1 | IP:::1
+[2025-12-04 03:24:45] USER:admin | ROLE:admin | AKSI:HALAMAN DIAKSES | HALAMAN:/pegawai/list.php | IP:::1
+[2025-12-04 03:24:53] USER:admin | ROLE:admin | AKSI:HALAMAN DIAKSES | HALAMAN:/pegawai/add.php | IP:::1
+[2025-12-04 03:25:10] USER:admin | ROLE:admin | AKSI:HALAMAN DIAKSES | HALAMAN:/pegawai/add.php | IP:::1
+[2025-12-04 03:25:10] USER:admin | ROLE:admin | AKSI:HALAMAN DIAKSES | HALAMAN:/pegawai/list.php | IP:::1
+[2025-12-04 03:25:19] USER:admin | ROLE:admin | AKSI:HALAMAN DIAKSES | HALAMAN:/pegawai/delete.php?id=2 | IP:::1
+[2025-12-04 03:25:19] USER:admin | ROLE:admin | AKSI:HALAMAN DIAKSES | HALAMAN:/pegawai/list.php | IP:::1
+[2025-12-04 07:34:16] USER:admin | ROLE:admin | AKSI:HALAMAN DIAKSES | HALAMAN:/pegawai/add.php | IP:::1
+[2025-12-04 07:34:37] USER:admin | ROLE:admin | AKSI:HALAMAN DIAKSES | HALAMAN:/pegawai/add.php | IP:::1
+[2025-12-04 07:34:37] USER:admin | ROLE:admin | AKSI:HALAMAN DIAKSES | HALAMAN:/pegawai/list.php | IP:::1
+[2025-12-04 07:35:17] USER:admin | ROLE:admin | AKSI:HALAMAN DIAKSES | HALAMAN:/pegawai/add.php | IP:::1
+[2025-12-04 07:38:27] USER:admin | ROLE:admin | AKSI:HALAMAN DIAKSES | HALAMAN:/pegawai/add.php | IP:::1
+[2025-12-04 07:39:28] USER:admin | ROLE:admin | AKSI:HALAMAN DIAKSES | HALAMAN:/pegawai/add.php | IP:::1
+[2025-12-04 07:39:30] USER:admin | ROLE:admin | AKSI:HALAMAN DIAKSES | HALAMAN:/pegawai/list.php | IP:::1
+[2025-12-04 07:39:31] USER:admin | ROLE:admin | AKSI:HALAMAN DIAKSES | HALAMAN:/pegawai/list.php | IP:::1
+[2025-12-04 07:39:31] USER:admin | ROLE:admin | AKSI:HALAMAN DIAKSES | HALAMAN:/pegawai/list.php | IP:::1
+[2025-12-04 07:39:31] USER:admin | ROLE:admin | AKSI:HALAMAN DIAKSES | HALAMAN:/pegawai/list.php | IP:::1
+[2025-12-04 07:39:32] USER:admin | ROLE:admin | AKSI:HALAMAN DIAKSES | HALAMAN:/pegawai/add.php | IP:::1
+[2025-12-04 07:39:48] USER:admin | ROLE:admin | AKSI:HALAMAN DIAKSES | HALAMAN:/pegawai/add.php | IP:::1
+[2025-12-04 07:39:48] USER:admin | ROLE:admin | AKSI:HALAMAN DIAKSES | HALAMAN:/pegawai/list.php?msg=added | IP:::1
+[2025-12-04 07:40:46] USER:admin | ROLE:admin | AKSI:HALAMAN DIAKSES | HALAMAN:/pegawai/edit.php?id=3 | IP:::1
+[2025-12-04 07:40:54] USER:admin | ROLE:admin | AKSI:HALAMAN DIAKSES | HALAMAN:/pegawai/edit.php?id=3 | IP:::1
+[2025-12-04 07:40:56] USER:admin | ROLE:admin | AKSI:HALAMAN DIAKSES | HALAMAN:/pegawai/edit.php?id=3 | IP:::1
+[2025-12-04 07:40:56] USER:admin | ROLE:admin | AKSI:HALAMAN DIAKSES | HALAMAN:/pegawai/edit.php?id=3 | IP:::1
+[2025-12-04 07:40:56] USER:admin | ROLE:admin | AKSI:HALAMAN DIAKSES | HALAMAN:/pegawai/edit.php?id=3 | IP:::1
+[2025-12-04 07:41:04] USER:admin | ROLE:admin | AKSI:HALAMAN DIAKSES | HALAMAN:/pegawai/edit.php?id=3 | IP:::1
+[2025-12-04 07:41:04] USER:admin | ROLE:admin | AKSI:HALAMAN DIAKSES | HALAMAN:/pegawai/list.php?msg=updated | IP:::1
+[2025-12-04 07:41:23] USER:admin | ROLE:admin | AKSI:HALAMAN DIAKSES | HALAMAN:/pegawai/edit.php?id=3 | IP:::1
+[2025-12-04 07:41:29] USER:admin | ROLE:admin | AKSI:HALAMAN DIAKSES | HALAMAN:/pegawai/edit.php?id=3 | IP:::1
+[2025-12-04 07:41:29] USER:admin | ROLE:admin | AKSI:HALAMAN DIAKSES | HALAMAN:/pegawai/list.php?msg=updated | IP:::1
+[2025-12-04 07:42:53] USER:admin | ROLE:admin | AKSI:HALAMAN DIAKSES | HALAMAN:/pegawai/list.php?msg=updated | IP:::1
+[2025-12-04 07:42:53] USER:admin | ROLE:admin | AKSI:HALAMAN DIAKSES | HALAMAN:/pegawai/list.php?msg=updated | IP:::1
+[2025-12-04 07:42:53] USER:admin | ROLE:admin | AKSI:HALAMAN DIAKSES | HALAMAN:/pegawai/list.php?msg=updated | IP:::1
+[2025-12-04 07:42:54] USER:admin | ROLE:admin | AKSI:HALAMAN DIAKSES | HALAMAN:/pegawai/list.php?msg=updated | IP:::1
+[2025-12-04 07:42:54] USER:admin | ROLE:admin | AKSI:HALAMAN DIAKSES | HALAMAN:/pegawai/list.php?msg=updated | IP:::1
+[2025-12-04 07:43:00] USER:admin | ROLE:admin | AKSI:HALAMAN DIAKSES | HALAMAN:/pegawai/delete.php?id=3 | IP:::1
+[2025-12-04 07:43:00] USER:admin | ROLE:admin | AKSI:HALAMAN DIAKSES | HALAMAN:/pegawai/list.php | IP:::1
+[2025-12-04 07:43:13] USER:admin | ROLE:admin | AKSI:HALAMAN DIAKSES | HALAMAN:/pegawai/list.php | IP:::1
+[2025-12-04 07:43:24] USER:admin | ROLE:admin | AKSI:HALAMAN DIAKSES | HALAMAN:/dashboard.php | IP:::1
+[2025-12-04 07:43:27] USER:admin | ROLE:admin | AKSI:HALAMAN DIAKSES | HALAMAN:/logout.php | IP:::1
+[2025-12-04 07:43:27] USER:admin | ROLE:admin | AKSI:USER LOGOUT | HALAMAN:/logout.php | IP:::1
+[2025-12-04 07:43:43] USER:GUEST | ROLE:- | AKSI:HALAMAN DIAKSES | HALAMAN:/pegawai/list.php | IP:::1
+[2025-12-04 07:48:18] USER:admin | ROLE:admin | AKSI:HALAMAN DIAKSES | HALAMAN:/dashboard.php | IP:::1
+[2025-12-04 07:48:25] USER:admin | ROLE:admin | AKSI:HALAMAN DIAKSES | HALAMAN:/dashboard.php | IP:::1
+[2025-12-04 07:48:32] USER:admin | ROLE:admin | AKSI:HALAMAN DIAKSES | HALAMAN:/logout.php | IP:::1
+[2025-12-04 07:48:32] USER:admin | ROLE:admin | AKSI:USER LOGOUT | HALAMAN:/logout.php | IP:::1
+[2025-12-04 07:58:15] USER:admin | ROLE:admin | AKSI:HALAMAN DIAKSES | HALAMAN:/dashboard.php | IP:::1
+[2025-12-04 07:58:52] USER:admin | ROLE:admin | AKSI:HALAMAN DIAKSES | HALAMAN:/dashboard.php | IP:::1
+[2025-12-04 07:59:12] USER:admin | ROLE:admin | AKSI:HALAMAN DIAKSES | HALAMAN:/dashboard.php | IP:::1
+[2025-12-04 07:59:12] USER:admin | ROLE:admin | AKSI:HALAMAN DIAKSES | HALAMAN:/dashboard.php | IP:::1
+[2025-12-04 07:59:12] USER:admin | ROLE:admin | AKSI:HALAMAN DIAKSES | HALAMAN:/dashboard.php | IP:::1
+[2025-12-04 07:59:12] USER:admin | ROLE:admin | AKSI:HALAMAN DIAKSES | HALAMAN:/dashboard.php | IP:::1
+[2025-12-04 07:59:13] USER:admin | ROLE:admin | AKSI:HALAMAN DIAKSES | HALAMAN:/pegawai/list.php | IP:::1
+[2025-12-04 07:59:19] USER:admin | ROLE:admin | AKSI:HALAMAN DIAKSES | HALAMAN:/pegawai/add.php | IP:::1
+[2025-12-04 07:59:29] USER:admin | ROLE:admin | AKSI:HALAMAN DIAKSES | HALAMAN:/pegawai/add.php | IP:::1
+[2025-12-04 07:59:29] USER:admin | ROLE:admin | AKSI:HALAMAN DIAKSES | HALAMAN:/pegawai/list.php?msg=added | IP:::1
+[2025-12-04 07:59:31] USER:admin | ROLE:admin | AKSI:HALAMAN DIAKSES | HALAMAN:/pegawai/edit.php?id=3 | IP:::1
+[2025-12-04 07:59:38] USER:admin | ROLE:admin | AKSI:HALAMAN DIAKSES | HALAMAN:/pegawai/edit.php?id=3 | IP:::1
+[2025-12-04 07:59:38] USER:admin | ROLE:admin | AKSI:HALAMAN DIAKSES | HALAMAN:/pegawai/list.php?msg=updated | IP:::1
+[2025-12-04 07:59:43] USER:admin | ROLE:admin | AKSI:HALAMAN DIAKSES | HALAMAN:/pegawai/delete.php?id=3 | IP:::1
+[2025-12-04 07:59:43] USER:admin | ROLE:admin | AKSI:HALAMAN DIAKSES | HALAMAN:/pegawai/list.php | IP:::1
+[2025-12-04 07:59:43] USER:admin | ROLE:admin | AKSI:HALAMAN DIAKSES | HALAMAN:/dashboard.php | IP:::1
+[2025-12-04 07:59:46] USER:admin | ROLE:admin | AKSI:HALAMAN DIAKSES | HALAMAN:/logout.php | IP:::1
+[2025-12-04 07:59:46] USER:admin | ROLE:admin | AKSI:LOGOUT | HALAMAN:/logout.php | IP:::1
+[2025-12-04 08:02:44] USER:admin | ROLE:admin | AKSI:HALAMAN DIAKSES | HALAMAN:/dashboard.php | IP:::1
+[2025-12-04 08:02:46] USER:admin | ROLE:admin | AKSI:HALAMAN DIAKSES | HALAMAN:/pegawai/list.php | IP:::1
+[2025-12-04 08:04:49] USER:admin | ROLE:admin | AKSI:AUTO LOGOUT (IDLE 10 MENIT) | HALAMAN:/pegawai/add.php | IP:::1
